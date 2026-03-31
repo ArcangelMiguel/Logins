@@ -1,0 +1,10 @@
+C:\Users\OZOG VIAL SRL\source\repos\Login\bin\Release\Login.exe.config
+C:\Users\OZOG VIAL SRL\source\repos\Login\bin\Release\Login.exe
+C:\Users\OZOG VIAL SRL\source\repos\Login\bin\Release\Login.pdb
+C:\Users\OZOG VIAL SRL\source\repos\Login\obj\Release\Login.csproj.AssemblyReference.cache
+C:\Users\OZOG VIAL SRL\source\repos\Login\obj\Release\Login.Form1.resources
+C:\Users\OZOG VIAL SRL\source\repos\Login\obj\Release\Login.Properties.Resources.resources
+C:\Users\OZOG VIAL SRL\source\repos\Login\obj\Release\Login.csproj.GenerateResource.cache
+C:\Users\OZOG VIAL SRL\source\repos\Login\obj\Release\Login.csproj.CoreCompileInputs.cache
+C:\Users\OZOG VIAL SRL\source\repos\Login\obj\Release\Login.exe
+C:\Users\OZOG VIAL SRL\source\repos\Login\obj\Release\Login.pdb
